@@ -1,0 +1,132 @@
+/* General Page Style */
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(to bottom, #4facfe, #00f2fe); /* Sky Gradient */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    color: #fff;
+}
+
+/* Main Heading */
+h1 {
+    text-align: center;
+    color: #fff;
+    font-size: 2.5rem;
+    margin-top: 40px;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    letter-spacing: 1px;
+}
+
+/* Input Section */
+#input-container {
+    text-align: center;
+    margin-bottom: 30px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    width: 320px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+/* Inputs */
+input {
+    padding: 12px;
+    margin-bottom: 15px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+    background: rgba(255,255,255,0.9);
+    outline: none;
+    transition: 0.3s ease;
+}
+
+input:focus {
+    box-shadow: 0 0 8px #4facfe;
+    transform: scale(1.03);
+}
+
+/* Button */
+button {
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    margin-top: 10px;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+/* Results Card */
+.info {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    margin-top: 25px;
+    display: none;
+    flex-direction: column;
+    backdrop-filter: blur(12px);
+    animation: slideUp 0.8s ease-in-out;
+    width: 350px;
+}
+
+/* Title inside result */
+.info-title {
+    color: #fff;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+/* Data Values */
+.info-data {
+    margin: 10px 0;
+    font-size: 18px;
+    font-weight: 500;
+    color: #fff;
+    background: rgba(255,255,255,0.25);
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: inset 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* Smooth animations */
+@keyframes fadeIn {
+    from {opacity: 0; transform: scale(0.9);}
+    to {opacity: 1; transform: scale(1);}
+}
+
+@keyframes slideUp {
+    from {opacity: 0; transform: translateY(30px);}
+    to {opacity: 1; transform: translateY(0);}
+}
